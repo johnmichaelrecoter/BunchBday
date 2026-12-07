@@ -16,9 +16,12 @@ window.CARD_CONFIG = {
   ],
 
   photos: [
-    { src: "img/photo1.svg", caption: "Hari pertama kita" },
-    { src: "img/photo2.svg", caption: "Jalan-jalan sore" },
-    { src: "img/photo3.svg", caption: "Selalu bersamamu" }
+    { src: "Bunch1.png", caption: "Gubat QC" },
+    { src: "Bunch2.png", caption: "Street Kohi" },
+    { src: "Bunch3.png", caption: "Yabu" },
+     { src: "Bunch4.png", caption: "Photobooth" },
+     { src: "Bunch5.png", caption: "Habanero" },
+     { src: "Bunch6.png", caption: "Aegyo Cafe" }
   ],
 
   bubbles: [
