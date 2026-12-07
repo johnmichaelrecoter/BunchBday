@@ -16,8 +16,8 @@ window.CARD_CONFIG = {
   ],
 
   photos: [
-     { src: "6.png", caption: "Aegyo Cafe" },
-     { src: "5.png", caption: "Habanero" },
+     { src: "5.png", caption: "Aegyo Cafe" },
+     { src: "6.png", caption: "Habanero" },
      { src: "4.png", caption: "Photobooth" },
      { src: "3.png", caption: "Yabu" },
      { src: "2.png", caption: "Street Kohi" },
