@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Happy Birthday 💙</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Playfair+Display:wght@600;700&family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="hearts" aria-hidden="true"></div>
+  <nav id="dots" aria-label="Progress"></nav>
+
+  <main id="app">
+
+    <!-- 1. Envelope -->
+    <section class="scene" data-scene="0">
+      <div class="envelope" id="envelope" role="button" tabindex="0" aria-label="Buka surat">
+        <div class="env-back"></div>
+        <div class="letter">
+          <div class="letter-mascot">🎈🐱</div>
+          <h1>Happy Birthday,</h1>
+          <h2 id="recipient">"Sir Abe" "Abe" "Uncle" "Baham" "Bunch"</h2>
+          <p id="letterText"></p>
+        </div>
+        <div class="env-front"></div>
+        <div class="env-flap"></div>
+      </div>
+      <button class="btn hidden" id="btnStart">Start the Surprise <span>→</span></button>
+      <p class="hint" id="envHint">Tap the Envelope to Open it ✨</p>
+    </section>
+
+    <!-- 2. Diary -->
+    <section class="scene" data-scene="1">
+      <h2 class="title">My Secret Diary</h2>
+      <p class="sub">Tap the book to spin its lock &amp; read it</p>
+      <div class="diary" id="diary" role="button" tabindex="0">
+        <div class="diary-cover"><span class="diary-label">Dearest bunch</span><span class="lock">🔒</span></div>
+        <div class="diary-page" id="diaryPage"></div>
+      </div>
+      <button class="btn hidden" id="btnDiaryNext">Continue <span>→</span></button>
+    </section>
+
+    <!-- 3. Memories -->
+    <section class="scene" data-scene="2">
+      <h2 class="title">Our Memories</h2>
+      <p class="sub">Drag &amp; throw the stack of photos to view them! 📸</p>
+      <div class="stack" id="stack"></div>
+      <button class="btn" id="btnMemNext">Time for Cake! <span>→</span></button>
+    </section>
+
+    <!-- 4. Cut the cake -->
+    <section class="scene" data-scene="3">
+      <h2 class="title">Time for Cake!</h2>
+      <p class="sub">Drag the knife from left to right to cut the cake! 🍰</p>
+      <div class="cake-wrap" id="cakeCut">
+        <div class="cake"><div class="candle"><i class="flame"></i></div><div class="tier t3"></div><div class="tier t2"></div><div class="tier t1"></div><div class="plate"></div></div>
+        <div class="cut-line" id="cutLine"></div>
+      </div>
+      <div class="slider" id="slider"><div class="knob" id="knob">🔪</div><span id="sliderText">Drag to cut the cake!</span></div>
+      <button class="btn hidden" id="btnCakeNext">Continue <span>→</span></button>
+    </section>
+
+    <!-- 5. Make a wish -->
+    <section class="scene" data-scene="4">
+      <h2 class="title" id="wishTitle">Yummy! Make a wish...</h2>
+      <p class="sub" id="wishSub">The candle has been blown out by love! ✨</p>
+      <div class="cake-wrap"><div class="cake out"><div class="candle"><i class="flame"></i></div><div class="tier t3"></div><div class="tier t2"></div><div class="tier t1"></div><div class="plate"></div></div></div>
+      <textarea id="wishInput" class="wish-input" maxlength="300" placeholder="Write your wish here..."></textarea>
+      <button class="btn" id="btnWish">Make a Wish <span>→</span></button>
+    </section>
+
+    <!-- 6. Floating wishes -->
+    <section class="scene" data-scene="5">
+      <h2 class="title">Floating Wishes</h2>
+      <p class="sub">Pop the 3D soap bubbles to reveal your wishes! 🫧</p>
+      <div class="bubble-box" id="bubbleBox"></div>
+      <div class="note" id="note">✨ 💙 ✨<p id="noteText">Click the first bubble...</p></div>
+      <h3 class="closing" id="closing">Happy Birthday, Bunch </h3>
+      <small class="forever">FOREVER &amp; ALWAYS YOURS</small>
+      <button class="btn" id="btnBubbleNext">Open Your Gift <span>→</span></button>
+    </section>
+
+    <!-- 7. Gift -->
+    <section class="scene" data-scene="6">
+      <h2 class="title">One More Thing...</h2>
+      <p class="sub">Click the premium gift box to open your special gift! 🎁</p>
+      <div class="gift" id="gift" role="button" tabindex="0" aria-label="Buka kado">
+        <span class="tag">For You ✨</span>
+        <div class="gift-lid"></div><div class="gift-box"></div>
+      </div>
+      <div class="reveal hidden" id="reveal">
+        <h3 id="giftTitle">Surprise!</h3><p id="giftText"></p>
+        <button class="btn" id="btnReplay">Click to restart ↺</button>
+      </div>
+    </section>
+
+  </main>
+  <audio id="bgm" src="Tadhana - Up Dharma Down (Official Lyric Video).mp3" loop preload="auto"></audio>
+<button id="musicBtn" class="off" aria-label="Music on/off"><span class="ico">🔇</span> Music</button>
+<button id="sfxBtn" aria-label="Sound effects on/off"><span class="ico">🔊</span> Effects</button>
+  <script src="js/config.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
