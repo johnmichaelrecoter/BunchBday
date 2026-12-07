@@ -16,12 +16,12 @@ window.CARD_CONFIG = {
   ],
 
   photos: [
-    { src: "Bunch1.png", caption: "Gubat QC" },
-    { src: "Bunch2.png", caption: "Street Kohi" },
-    { src: "Bunch3.png", caption: "Yabu" },
-     { src: "Bunch4.png", caption: "Photobooth" },
-     { src: "Bunch5.png", caption: "Habanero" },
-     { src: "Bunch6.png", caption: "Aegyo Cafe" }
+    { src: "1.png", caption: "Gubat QC" },
+    { src: "2.png", caption: "Street Kohi" },
+    { src: "3.png", caption: "Yabu" },
+     { src: "4.png", caption: "Photobooth" },
+     { src: "5.png", caption: "Habanero" },
+     { src: "6.png", caption: "Aegyo Cafe" }
   ],
 
   bubbles: [
