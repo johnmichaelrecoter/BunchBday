@@ -254,7 +254,7 @@ function initWish() {
     const wish = $("#wishInput").value.trim();
     if (!wish) { $("#wishInput").focus(); $("#wishInput").placeholder = "Write your wish here..."; return; }
     confetti(60); sfx.wish();
-    $("#wishTitle").textContent = "Your wish is saved in my heart!";
+    $("#wishTitle").textContent = "Your wish is saved!";
     $("#wishSub").textContent = "May all your wishes come true 💙";
     setTimeout(() => go(5), 1600);
   };
